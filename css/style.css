@@ -66,3 +66,5 @@ body.hilex-welcome-open{overflow:hidden}
 .hilex-welcome__foot{margin:20px 0 0;font-size:.72rem;letter-spacing:.025em;color:#c9dfd2}
 @media(max-width:480px){.hilex-welcome{align-items:flex-start;padding:12px}.hilex-welcome__panel{margin:auto 0;padding:18px 13px 21px}.hilex-welcome__actions{flex-direction:column;gap:9px}.hilex-welcome__button,.hilex-welcome__learn{width:100%}.hilex-welcome__foot{font-size:.64rem}}
 @media(prefers-reduced-motion:reduce){.hilex-welcome *{scroll-behavior:auto}}
+
+.mission-identities{display:flex;align-items:center;gap:16px;margin-bottom:20px}.mission-identities .orbit{flex:0 0 78px;margin:0}.mission-identities small{line-height:1.4}.topbar{background:#0b3d2e}html{scroll-padding-top:100px}@media(max-width:600px){.topbar{position:relative;gap:10px}.topbar nav{top:100%}.hero{padding-top:30px}.topbar select{max-width:42%}}
